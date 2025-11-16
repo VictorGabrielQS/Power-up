@@ -1,4 +1,5 @@
 export function Input(props) {
+  
   return (
     <input
       {...props}
@@ -8,5 +9,6 @@ export function Input(props) {
       focus:outline-none
       dark:border-white/10 dark:bg-white/5 dark:text-white"
     />
+   
   );
 }
